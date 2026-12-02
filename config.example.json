@@ -1,0 +1,12 @@
+{
+  "model": "capri",
+  "city": "",
+  "search_command": "/buscar",
+  "sources_command": "/fuentes",
+  "max_messages": 20,
+  "max_results": 5,
+  "keep_alive": "30m",
+  "auto_search": true,
+  "router_model": "",
+  "suggest_notes": true
+}

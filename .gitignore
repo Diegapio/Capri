@@ -1,0 +1,24 @@
+# Entorno virtual y cachés
+.venv/
+__pycache__/
+*.pyc
+
+# Datos personales de cada PC (conversaciones, libreta y configuración local)
+history.json
+memory.json
+config.json
+*.tmp
+
+# Generados por las herramientas (variantes de modelo e informes de comparación)
+Modelfile.*
+comparaciones/
+
+# Editor / sistema
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+
+# Claves de proveedores de API e informes de diagnóstico (nunca se suben)
+secrets.json
+diagnosticos/
